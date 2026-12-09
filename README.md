@@ -56,9 +56,6 @@ Bulk-verifies, standardises, scores and geocodes messy Nigerian and internationa
 
 ## ✨ Personal projects
 
-### 📊 [RFM Customer Segmentation for Retail Banking](https://github.com/iykrichie/rfmSegmentation)
-Adapts recency-frequency-monetary scoring to 6 months of retail-bank transaction behaviour to rank customer value and target retention.
-
 ### ⚽ [FootyMetrics: Probabilistic match modelling](https://github.com/iykrichie/FootyMetrics)
 A Dixon-Coles bivariate Poisson model with 10,000-run Monte Carlo simulation, probability calibration and Brier-score backtesting. It's a sandbox for the same uncertainty-modelling skills used in credit risk.
 
