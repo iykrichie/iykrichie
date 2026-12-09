@@ -1,86 +1,74 @@
-# Ikechukwu R. Mbaliri
+# Ikechukwu (Richard) Mbaliri
+
+**Head of Data & AI · Financial Services · AI Governance · Private LLM Systems**
 
 <div align="center">
-  <img src="https://img.shields.io/badge/AI_Architect-Private_AI_Systems-0052CC?style=for-the-badge&logo=openai&logoColor=white" alt="AI Architect" />
-  <img src="https://img.shields.io/badge/Fintech-Data_Engineering-8A2BE2?style=for-the-badge&logo=apachespark&logoColor=white" alt="Fintech" />
-  <img src="https://img.shields.io/badge/Cloud_%26_On--Prem-Trusted_Infrastructure-108A00?style=for-the-badge&logo=docker&logoColor=white" alt="Cloud and On-Prem" />
+  <img src="https://img.shields.io/badge/Data_%26_AI_Leadership-Financial_Services-0052CC?style=for-the-badge" alt="Data & AI Leadership" />
+  <img src="https://img.shields.io/badge/Private_AI-On--Prem_LLMs-108A00?style=for-the-badge&logo=ollama&logoColor=white" alt="Private AI" />
+  <img src="https://img.shields.io/badge/Azure_%7C_Databricks_%7C_Python-Platforms-8A2BE2?style=for-the-badge&logo=databricks&logoColor=white" alt="Platforms" />
 </div>
 
 <br/>
 
-> **Building secure and impactful artificial intelligence and data systems for regulated industries.** <br/>
-> I design private and scalable artificial intelligence infrastructure that assists organizations in transitioning from experimentation to dependable business value.
+> I lead data and AI teams in regulated financial services, and I still build.
+> 16 years in technology, 8+ in data science and AI: from fraud detection and credit pricing models to governed, production-grade GenAI.
 
-I operate at the intersection of strategy, software engineering, and applied artificial intelligence. My primary focus is assisting teams in migrating from cloud reliant experimentation to robust and governable systems that execute efficiently within internal environments. This is particularly relevant in finance, insurance, and data intensive operations. My objective is to ensure artificial intelligence is practical, secure, and valuable, particularly in environments where privacy, regulatory compliance, and operational reliability are paramount.
-
-*Note: Several enterprise systems architected during my tenure with past employers remain proprietary and are accordingly marked as private repositories.*
+- 🏦 **Now:** Head of Data Management & Analytics at a multi-entity financial services group
+- 🏆 **Previously:** Head of AI & Insights (tier-1 bank; award-winning AI knowledge platform) · Head of Data Science (built a digital bank's data platform on Azure Databricks) · Lead Data Scientist (first in-house bank fraud detection tool)
+- 🌍 **Open to:** Data & AI leadership roles in Ireland, the EU, Canada and Australia
 
 ---
 
-## 🧠 Core Competencies & Tech Stack
+## 🧠 What I work on
 
-| Domain | Skills & Technologies |
+| Area | Tools & methods |
 | :--- | :--- |
-| **🤖 Enterprise AI Architecture** | Local Language Model Orchestration, Retrieval Augmented Generation, Agentic Systems (Ollama, LlamaIndex) |
-| **💻 Software Engineering** | TypeScript, Node.js, Python, React (Next.js/Vite), WebSockets, Application Programming Interfaces |
-| **☁️ Data & Infrastructure** | Data Centralization, Docker, AWS, Azure, GCP, Nginx, PostgreSQL, Web Workers |
-| **📈 Business Value Delivery** | Financial Reconciliation, Risk Workflows, Document Processing (OCR), Data Quality |
+| **AI strategy & governance** | Model risk, responsible AI, data quality frameworks, ISO 27001-aligned controls |
+| **Generative AI** | RAG, agentic workflows, local LLM orchestration (Ollama, LlamaIndex), document intelligence and OCR |
+| **Data platforms & MLOps** | Azure, Databricks, AWS, MLflow, Docker, PostgreSQL |
+| **Analytics & ML** | Fraud detection, credit and loan pricing, churn, segmentation (RFM), probabilistic modelling |
+| **Engineering** | Python, SQL, PySpark, TypeScript, Node.js, React |
 
 ---
 
-## ✨ Featured Architecture & Systems
+## 🚀 Production systems I designed and deployed
 
-### 🔍 [AIMatch: High Performance Reconciliation Engine](https://github.com/iykrichie/ai_recon_match_local)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white) ![Ollama](https://img.shields.io/badge/Local_AI-Ollama-black?style=flat-square&logo=ollama&logoColor=white)
+*Built for and owned by my employer, a financial services group, and running in production. The code is proprietary, so it is not public. Walkthroughs are available on request.*
 
-**Automated financial reconciliation combining deterministic matching with local artificial intelligence semantic fallbacks.**
-* **Problem:** Manual matching of Bank versus General Ledger entries is prone to error and consumes significant time. Furthermore, financial data is often too sensitive for external cloud language models.
-* **Approach:** Designed a strict two phase matching architecture. The initial phase enforces exact one to one matches and extracts patterns from noisy narratives. The subsequent phase applies a circuit breaker aggregation algorithm for complex matching scenarios. Incorporated a local language model for the semantic matching of ambiguous records to ensure complete data privacy.
+### 🔍 AIMatch: GL and bank reconciliation engine with private AI
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Ollama](https://img.shields.io/badge/Local_AI-Ollama-black?style=flat-square&logo=ollama&logoColor=white)
 
-### 📄 [Coronation OCR: Intelligent Claims Processing](https://github.com/iykrichie/claimscan_ai_local)
-![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/RAG-LlamaIndex-blueviolet?style=flat-square) ![AI](https://img.shields.io/badge/Multi--Agent-Qwen%20%7C%20MiniCPM-darkred?style=flat-square)
+Automates bank-vs-ledger and internal general-ledger reconciliation.
+* **Problem:** Manual matching is slow and error-prone, and ledger data is too sensitive for cloud LLMs.
+* **Approach:** A strict two-phase engine: exact one-to-one matching with fuzzy identity checks on cleaned narrations, then aggregation for many-to-one cases. A **local** LLM resolves ambiguous records, so no data leaves the organisation.
 
-**Multimodal pipeline automating data extraction, reporting, and risk assessment for insurance claims.**
-* **Problem:** Manual processing of handwritten and printed insurance forms is slow, resulting in elevated overhead costs and compliance risks.
-* **Approach:** Constructed an offline system utilizing local vision and reasoning models for document parsing. Implemented role based access control portals to facilitate human oversight for both customers and claims handlers.
+### 📄 ClaimScan: AI document intelligence for insurance claims
+![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/RAG-LlamaIndex-blueviolet?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### 🌍 [CleanAddress: Enterprise Address Standardizer](https://github.com/iykrichie/CleanAddress)
-![API](https://img.shields.io/badge/REST-API_Design-0052CC?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Caching](https://img.shields.io/badge/Architecture-In--Memory_Cache-ff69b4?style=flat-square)
+An offline multimodal OCR pipeline that extracts data from handwritten and printed claim forms and risk-scores them with local vision and reasoning models. Role-based review portals keep claims handlers in the loop.
 
-**Programmable application programming interface and web application for bulk processing, standardizing, and geocoding unstructured addresses.**
-* **Problem:** Unstructured Nigerian address data limits operational efficiency and geographical insights.
-* **Approach:** Engineered a hybrid pipeline integrating Google enterprise services with deep Nigerian domain logic. Increased throughput significantly by utilizing a concurrent asynchronous worker pool and an internal memory cache layer.
+### 🌍 CleanAddress: address verification and standardisation API
+![API](https://img.shields.io/badge/REST-API-0052CC?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-### 📊 Data Science & Analytics Projects
-
-#### 💨 [Lagos Air Quality Monitoring System](https://github.com/iykrichie/AirQualityMonitoringSystem)
-![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white) ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-lightgrey?style=flat-square)
-
-**A desktop application that retrieves, analyzes, and visualizes air quality data from the Astra database or local files.**
-* **Problem:** Air quality data was isolated in remote databases, making it difficult for stakeholders to visualize and analyze information promptly.
-* **Approach:** Built an interactive Python graphical user interface connected to a remote Cassandra database. Utilized data manipulation libraries to dynamically query and plot metrics, providing users with immediate visual feedback.
+Bulk-verifies, standardises, scores and geocodes messy Nigerian and international addresses for KYC, delivery and risk teams. It combines Google Address Validation and Places with local parsing rules, a concurrent async worker pool and an in-memory cache.
 
 ---
+
+## ✨ Personal projects
+
+### 📊 [RFM Customer Segmentation for Retail Banking](https://github.com/iykrichie/rfmSegmentation)
+Adapts recency-frequency-monetary scoring to 6 months of retail-bank transaction behaviour to rank customer value and target retention.
+
+### ⚽ [FootyMetrics: Probabilistic match modelling](https://github.com/iykrichie/FootyMetrics)
+A Dixon-Coles bivariate Poisson model with 10,000-run Monte Carlo simulation, probability calibration and Brier-score backtesting. It's a sandbox for the same uncertainty-modelling skills used in credit risk.
+
+### 💨 [Lagos Air Quality Monitoring System](https://github.com/iykrichie/AirQualityMonitoringSystem)
+A Python desktop app that queries a remote Cassandra (Astra DB) store and plots air-quality metrics on demand.
+
+---
+
+## 🏅 Certifications
+Google Cloud: Generative AI, LLMs, Responsible AI, BigQuery ML · Microsoft Azure Fundamentals
 
 ## 🔗 Connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/ikechukwumbaliri/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/iykrichie">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iykrichie&show_icons=true&theme=radical&hide_border=true" alt="iykrichie's GitHub stats" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=iykrichie&label=Profile%20Views&color=brightgreen&style=flat" alt="Profile views" />
-</div>
+<a href="https://www.linkedin.com/in/ikechukwumbaliri/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
